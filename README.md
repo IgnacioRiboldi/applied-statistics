@@ -81,3 +81,22 @@ The overall correlation was approximately 0.96, showing a strong positive relati
 - Table result: https://www.geeksforgeeks.org/python/how-to-make-a-table-in-python/
 
 - Lambda funtion: https://www.datacamp.com/tutorial/python-lambda-functions
+
+## Problem 4: Comparing the Species Using ANOVA
+
+- A little bit about ANOVA: https://www.datacamp.com/tutorial/anova-test?utm_cid=19589720821&utm_aid=157098104775&utm_campaign=230119_1-ps-other~dsa-tofu~all_2-b2c_3-europe_4-prc_5-na_6-na_7-le_8-pdsh-go_9-nb-e_10-na_11-na&utm_loc=1007850-&utm_mtd=-c&utm_kw=&utm_source=google&utm_medium=paid_search&utm_content=ps-other~europe-en~dsa~tofu~tutorial~data-analysis&gad_source=1&gad_campaignid=19589720821&gbraid=0AAAAADQ9WsF66MZTa_skiavxDsZ9yE-4y&gclid=CjwKCAiAt6_YBhA7EiwAeGntHFnrWOrKtRtZVfoTTYM3tdKAFwwTvG6J1JOpksKyPQB1t6JUcgKrYhoCFN8QAvD_BwE
+
+
+Null Hypothesis and Alternate Hypothesis:
+
+Hypothesis testing:
+
+- https://www.datacamp.com/tutorial/hypothesis-testing
+
+- https://medium.com/@ja_x/hypothesis-testing-with-python-98527807d1d1
+
+- https://www.w3schools.com/python/scipy/scipy_statistical_significance_tests.php
+
+One-way ANOVA - F-Statistic and P-Value
+
+- https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html
